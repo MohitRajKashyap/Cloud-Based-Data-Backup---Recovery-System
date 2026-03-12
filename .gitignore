@@ -1,0 +1,30 @@
+# Maven/Java ignore rules
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+### Logs ###
+logs/
+*.log
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Build ###
+out/
+build/
+
+### Spring Boot ###
+*.pid
+
+### Environment / Secrets ###
+.env
+application-local.properties
+application-*.yml
+
